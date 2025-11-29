@@ -1,0 +1,200 @@
+body{
+    background-color: black;
+}
+.div1{
+    display: flex;
+    justify-content: center;
+}
+li{
+    list-style: none;
+    display: inline;
+    margin-left: 10px;
+}
+.img1{
+    width: 40px;
+    height: 40px;
+    background-color: white;
+    margin-right: 100px;
+}
+.img2{
+    width: 150px;
+    height: 70px;
+    margin-right: 40px;
+    border-radius: 10px;
+}
+.button1{
+    border-radius: 20px;
+    background-color: black;
+    color: white;
+    border-color: white;
+    margin-left: 100px;
+    width: 100px;
+    height: 50px;
+}
+.button2{
+    border-radius: 20px;
+    background-color: red;
+    color: white;
+    border-color: white;
+    margin-left: 80px;
+    width: 100px;
+    height: 50px;
+}
+.img3{
+    width: 100%;
+    height: 100%;
+    margin-top: 20px;
+}
+.div3{
+    color: white;
+    text-align: center;
+}
+.img4{
+    width: 250px;
+    height: 180px;
+}
+.img5{
+    width: 250px;
+    height: 180px;
+
+}
+.img6{
+    width: 250px;
+    height: 180px;
+
+}
+.div5{
+    color: white;
+    text-align: center;
+}
+.div6{
+    display: flex;
+}
+h4{
+    color: red;
+    letter-spacing: 3px;
+}
+.div9{
+    display:flex ;
+}
+h1{
+    color: white;
+}
+p{
+    color: white;
+}
+.div10{
+    text-align: center;
+}
+.div11{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.div12{
+    width: 100%;
+    padding: 20px;
+}
+.div13{
+    width: 100%;
+    height: auto;
+}
+.div14{
+    text-align: center;
+}
+.div15{
+    flex: 1;
+    height: 100%;
+}
+.div17{
+    flex: 1;
+   height: 100%;
+}
+.div16{
+    display: flex;
+    text-align: center;
+}
+.div19{
+    display: flex;
+    margin-top: 20px;
+}
+.div22{
+    display: flex;
+}
+.div20{
+    margin-left: 20px;
+    text-align: center;
+}
+.div21{
+    margin-left: 20px;
+    text-align: center;
+}
+.div23{
+    text-align: center;
+    margin-left: 20px;
+}
+.div24{
+    margin-top: 20px;
+    margin-left: 30px;
+}
+.div25{
+    display: flex;
+}
+.div26{
+text-align: center;
+margin-left: 20px;
+}
+.div27{
+text-align: center;
+margin-left: 20px;
+
+}
+.div28{
+text-align: center;
+margin-left: 20px;
+
+}
+.div30{
+    display: flex;
+}
+.div31{
+    margin-left: 30px;
+}
+.div29{
+    text-align: center;
+}
+ul>li{
+    color: white;
+    text-decoration: none;
+}
+.div35{
+    display: flex;
+}
+.div33{
+    display: flex;
+    flex-direction: row;
+}
+.div34{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+.div37{
+    display: flex;
+    background-color: white;
+    color: black;
+    width: 300px;
+    height: 300px;
+    justify-content: center;
+    text-align: center;
+flex-direction: column;
+}
+.img9{
+    width: 50px;
+    height: 50px;
+    margin-left: 160px;
+}
+.div32{
+    margin-top: 20px;
+}
+
